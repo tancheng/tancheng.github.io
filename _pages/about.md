@@ -16,7 +16,7 @@ I am currently a software engineer at Google working on Edge TPU machine learnin
 - Reconfigurable Accelerator
 - Network-on-Chip
 
-I am dedicated to democratizing domain-specific reconfigurable dataflow acceleration, aiming at a [push-button solution](https://github.com/tancheng/CGRA-Flow) ([live web UI](https://cgra-flow.vercel.app/)) towards compilation, system and architecture design, synthesis, and tape-out. Most of our open-source research projects are developed under **[CoreDA Lab](https://github.com/coredac)** (*Co-design for Reconfigurable Dataflow Acceleration*) and my personal GitHub ([tancheng](https://github.com/tancheng)). I am open to research collaboration, let me know if you are interested!
+I am dedicated to democratizing domain-specific reconfigurable dataflow acceleration, aiming at a [push-button solution](https://github.com/tancheng/CGRA-Flow) towards compilation, system and architecture design, synthesis, and tape-out. Most of our open-source research projects are developed under **[CoreDA Lab](https://github.com/coredac)** (*Co-design for Reconfigurable Dataflow Acceleration*) and my personal GitHub ([tancheng](https://github.com/tancheng)). I am open to research collaboration, let me know if you are interested!
 
 [![Neura-Flow demo 20260307](https://github.com/user-attachments/assets/bb8ae79b-ecf5-4b13-ade3-935b39a449c5)](https://cgra-flow.vercel.app/)
 <p align="center"><em>Interactive Web Demo: <a href="https://cgra-flow.vercel.app/" target="_blank" rel="noopener noreferrer">Try CGRA-Flow Online →</a></em></p>
@@ -40,8 +40,6 @@ Open-Source Projects
 - [CGRA-Flow](https://github.com/tancheng/CGRA-Flow) ([Live Web UI](https://cgra-flow.vercel.app/)), an integrated framework for compilation, exploration, synthesis, and development of spatial accelerators.
 - [MACO](https://github.com/coredac/MACO), a multi-agent LLM framework for automated CGRA hardware/software co-design.
 - [Zeonica](https://github.com/tancheng/zeonica), a unified cycle-level simulator for CGRAs and wafer-scale spatial accelerators.
-- [Synapse](https://github.com/coredac/synapse), a dataflow programming model for spatial architectures.
-- [Amoeba](https://github.com/coredac/amoeba), a task-based dataflow compiler.
 - [CGRA-Mapper](https://github.com/tancheng/CGRA-Mapper), an LLVM pass that generates CDFG and maps them onto a customizable CGRA.
 - [MLIR-CGRA](https://github.com/tancheng/mlir-cgra), MLIR dialects/passes to enable the efficient acceleration of ML models on CGRAs.
 - [OpenCGRA](https://github.com/pnnl/opencgra), a CGRA framework for modeling, testing, and evaluating CGRAs.
