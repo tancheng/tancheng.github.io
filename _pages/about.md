@@ -16,13 +16,16 @@ I am currently a software engineer at Google working on Edge TPU machine learnin
 - Reconfigurable Accelerator
 - Network-on-Chip
 
-I am dedicated to democratizing domain-specific reconfigurable dataflow acceleration, aiming at a [push-button solution](https://github.com/tancheng/CGRA-Flow) towards compilation, system and architecture design, synthesis, and tape-out. Most of my research works are open-source at [https://github.com/tancheng](https://github.com/tancheng). I am open to research collaboration, let me know if you are interested!
+I am dedicated to democratizing domain-specific reconfigurable dataflow acceleration, aiming at a [push-button solution](https://github.com/tancheng/CGRA-Flow) ([live web UI](https://cgra-flow.vercel.app/)) towards compilation, system and architecture design, synthesis, and tape-out. Most of our open-source research projects are developed under **[Coreda Lab](https://github.com/coredac)** (*Co-design for Reconfigurable Dataflow Acceleration*) and my personal GitHub ([tancheng](https://github.com/tancheng)). I am open to research collaboration, let me know if you are interested!
 
-![Neura-Flow demo 20260307](https://github.com/user-attachments/assets/bb8ae79b-ecf5-4b13-ade3-935b39a449c5)
+[![Neura-Flow demo 20260307](https://github.com/user-attachments/assets/bb8ae79b-ecf5-4b13-ade3-935b39a449c5)](https://cgra-flow.vercel.app/)
+<p align="center"><em>Interactive Web Demo: <a href="https://cgra-flow.vercel.app/" target="_blank" rel="noopener noreferrer">Try CGRA-Flow Online →</a></em></p>
 
 
 Selected Publications
 ------
+- **[OSDI]** [TileLoom: Automatic Dataflow Planning for Tile-Based Languages on Spatial Dataflow Accelerators.](https://www.usenix.org/system/files/osdi26-li-wei.pdf) Zhenyu Bai, Wei Li, Heru Wang, Pranav Dangi, <u>Cheng Tan</u>, Zhiqiang Zhang, Huiying Lan, Weng-Fai Wong, Tulika Mitra. The 20th USENIX Symposium on Operating Systems Design and Implementation. Seattle, USA, July 2026.
+- **[PLDI]** [NEURA: A Unified and Retargetable Compilation Framework for Coarse-Grained Reconfigurable Architectures.](https://arxiv.org/abs/2604.04236) Shangkun Li, Jinming Ge, Diyuan Tao, Zeyu Li, Jiawei Liang, Linfeng Du, Xu Jiang, Wei Zhang, <u>Cheng Tan</u>. The 47th ACM SIGPLAN Conference on Programming Language Design and Implementation. Boulder, Colorado, USA, June 2026.
 - **[ASPLOS]** [Neura: A Unified Framework for Hierarchical and Adaptive CGRAs.](https://dl.acm.org/doi/abs/10.1145/3779212.3790193) <u>Cheng Tan</u>, Miaomiao Jiang, Yuqi Sun, Ruihong Yin, Yanghui Ou, Qing Zhong, Lei Ju, Jeff (Jun) Zhang. ACM International Conference on Architectural Support for Programming Languages and Operating Systems. Pittsburgh, USA, March 2026.
 - **[MICRO]** [ICED: An Integrated CGRA Framework Enabling DVFS-Aware Acceleration.](https://www.comp.nus.edu.sg/~tulika/MICRO24.pdf) <u>Cheng Tan</u>, Miaomiao Jiang, Deepak Patil, Yanghui Ou, Zhaoying Li, Lei Ju, Tulika Mitra, Hyunchul Park, Antonino Tumeo, Jeff (Jun) Zhang. IEEE/ACM International Symposium on Microarchitecture. Austin, TX, Nov 2024.
 - **[IEEE Micro]** [Bridging Python to Silicon: The SODA Toolchain.](https://ieeexplore.ieee.org/document/9786533) Nicolas Bohm Agostini, Serena Curzel, Jeff (Jun) Zhang, Ankur Limaye, <u>Cheng Tan</u>, Vinay Amatya, Marco Minutoli, Vito Giovanni Castellana, Joseph Manzano, David Brooks, Gu-Yeon Wei, Antonino Tumeo. IEEE Micro, 2022. <span style="color:red">**Best Paper Award**</span>.
@@ -33,8 +36,12 @@ Selected Publications
 
 Open-Source Projects
 ------
-- [Dataflow](https://github.com/coredac/dataflow), an MLIR-based dataflow compiler.
-- [CGRA-Flow](https://github.com/tancheng/CGRA-Flow), an integrated framework for compilation, exploration, synthesis, and development of spatial accelerators.
+- [Neura](https://github.com/coredac/neura), a unified MLIR-based dataflow compiler for reconfigurable spatial architectures.
+- [CGRA-Flow](https://github.com/tancheng/CGRA-Flow) ([Live Web UI](https://cgra-flow.vercel.app/)), an integrated framework for compilation, exploration, synthesis, and development of spatial accelerators.
+- [MACO](https://github.com/coredac/MACO), a multi-agent LLM framework for automated CGRA hardware/software co-design.
+- [Zeonica](https://github.com/tancheng/zeonica), a unified cycle-level simulator for CGRAs and wafer-scale spatial accelerators.
+- [Synapse](https://github.com/coredac/synapse), a dataflow programming model for spatial architectures.
+- [Amoeba](https://github.com/coredac/amoeba), a task-based dataflow compiler.
 - [CGRA-Mapper](https://github.com/tancheng/CGRA-Mapper), an LLVM pass that generates CDFG and maps them onto a customizable CGRA.
 - [MLIR-CGRA](https://github.com/tancheng/mlir-cgra), MLIR dialects/passes to enable the efficient acceleration of ML models on CGRAs.
 - [OpenCGRA](https://github.com/pnnl/opencgra), a CGRA framework for modeling, testing, and evaluating CGRAs.
@@ -76,7 +83,7 @@ Talks
 
 - Neura: A Unified Framework for Hierarchical and Adaptive CGRAs, ASPLOS'26.
 - [Hardware/Software Co-Design for Efficient Acceleration on CGRAs](https://youtu.be/0cVDH28pHxA), Rutgers REFAI Seminar'25.
-- ICED: An Integrated CGRA Framework Enabling DFVS-Aware Acceleration, MICRO'24.
+- ICED: An Integrated CGRA Framework Enabling DVFS-Aware Acceleration, MICRO'24.
 - VecPAC: A Vectorizable and Precision-Aware CGRA, ICCAD'23.
 - ASAP: Automatic Synthesis of Area-Efficient and Precision-Aware CGRAs, ICS'22.
 - DRIPS: Dynamic Rebalancing of Pipelined Streaming Applications on CGRAs, HPCA'22.
@@ -94,7 +101,7 @@ Talks
 
 Media
 ------
-- My research work **DynPaC** is feature in: [PNNL News](https://www.pnnl.gov/news-media/dynpac-receives-best-paper-award-iccd-2021).
+- My research work **DynPaC** is featured in: [PNNL News](https://www.pnnl.gov/news-media/dynpac-receives-best-paper-award-iccd-2021).
 - Representative **outstanding postdoc** in PNNL: [PNNL News](https://www.pnnl.gov/news-media/praises-postdocs).
 -	My research work **OpenCGRA** is featured in: [HPC wire](https://www.hpcwire.com/2021/06/18/pnnl-researchers-unveil-tool-to-accelerate-cgra-development), [CACM](https://m-cacm.acm.org/careers/253240-open-source-tool-helps-design-faster-energy-efficient-computers/fulltext?mobile=true), [MIRAGE](https://www.miragenews.com/surpassing-moores-law-574867/), [PNNL News](https://www.pnnl.gov/news-media/surpassing-moores-law).
 -	My research work **Stitch** is featured in: [Inceptive Mind](https://www.inceptivemind.com/stitch-fastest-independent-novel-chip-wearables/6976/), [NUS News](https://news.nus.edu.sg/research/future-wearables).
