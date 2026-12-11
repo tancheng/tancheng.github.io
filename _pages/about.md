@@ -16,7 +16,7 @@ I am currently a software engineer at Google working on Edge TPU machine learnin
 - Reconfigurable Accelerator
 - Network-on-Chip
 
-I am dedicated to democratizing domain-specific reconfigurable dataflow acceleration, aiming at a [push-button solution](https://github.com/tancheng/CGRA-Flow) ([live web UI](https://cgra-flow.vercel.app/)) towards compilation, system and architecture design, synthesis, and tape-out. Most of our open-source research projects are developed under **[Coreda Lab](https://github.com/coredac)** (*Co-design for Reconfigurable Dataflow Acceleration*) and my personal GitHub ([tancheng](https://github.com/tancheng)). I am open to research collaboration, let me know if you are interested!
+I am dedicated to democratizing domain-specific reconfigurable dataflow acceleration, aiming at a [push-button solution](https://github.com/tancheng/CGRA-Flow) ([live web UI](https://cgra-flow.vercel.app/)) towards compilation, system and architecture design, synthesis, and tape-out. Most of our open-source research projects are developed under **[CoreDA Lab](https://github.com/coredac)** (*Co-design for Reconfigurable Dataflow Acceleration*) and my personal GitHub ([tancheng](https://github.com/tancheng)). I am open to research collaboration, let me know if you are interested!
 
 [![Neura-Flow demo 20260307](https://github.com/user-attachments/assets/bb8ae79b-ecf5-4b13-ade3-935b39a449c5)](https://cgra-flow.vercel.app/)
 <p align="center"><em>Interactive Web Demo: <a href="https://cgra-flow.vercel.app/" target="_blank" rel="noopener noreferrer">Try CGRA-Flow Online →</a></em></p>
