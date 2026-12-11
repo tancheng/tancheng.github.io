@@ -9,7 +9,7 @@ redirect_from:
 
 *Google & ASU*
 
-I am currently a software engineer at Google working on Edge TPU machine learning compiler, and a research faculty at Arizona State University. I received my Ph.D. from the National University of Singapore. I have published papers as the first author across **all** top-tier architecture conferences (ISCA/MICRO/HPCA/ASPLOS/DAC/DATE/ICCAD/ASP-DAC). My research interests include:
+I am currently a software engineer at Google working on Edge TPU machine learning compiler, and a research faculty at Arizona State University. I received my Ph.D. from the National University of Singapore. I have published papers as the first author across **all** top-tier architecture conferences ([ISCA](https://www.comp.nus.edu.sg/~tulika/ISCA18.pdf)/[MICRO](https://www.comp.nus.edu.sg/~tulika/MICRO24.pdf)/[HPCA](https://ieeexplore.ieee.org/document/9773269)/[ASPLOS](https://dl.acm.org/doi/abs/10.1145/3779212.3790193)) and EDA conferences ([DAC](/publications/ML_CGRA_DAC23_camera_ready.pdf)/[DATE](https://past.date-conference.com/proceedings-archive/2021/pdf/1444.pdf)/[ICCAD](https://ieeexplore.ieee.org/document/10323910)/[ASP-DAC](https://ieeexplore.ieee.org/document/7059077)). My research interests include:
 - Machine Learning Compiler
 - Many-Core Architecture
 - Hardware/Software Co-Design
