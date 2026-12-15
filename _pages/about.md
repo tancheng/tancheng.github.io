@@ -18,8 +18,18 @@ I am currently a software engineer at Google working on Edge TPU machine learnin
 
 I am dedicated to democratizing domain-specific reconfigurable dataflow acceleration, aiming at a [push-button solution](https://github.com/tancheng/CGRA-Flow) towards compilation, system and architecture design, synthesis, and tape-out. Most of our open-source research projects are developed under **[CoreDA Lab](https://github.com/coredac)** (*Co-design for Reconfigurable Dataflow Acceleration*) and my personal GitHub ([tancheng](https://github.com/tancheng)). I am open to research collaboration, let me know if you are interested!
 
+<video controls preload="metadata" playsinline poster="/images/cgra_flow_demo_2026_poster.png" style="width:100%; border-radius:10px; box-shadow:0 6px 24px rgba(0,0,0,0.18);">
+  <source src="/assets/videos/cgra_flow_demo_2026.mp4" type="video/mp4">
+  Your browser does not support HTML5 video. <a href="/assets/videos/cgra_flow_demo_2026.mp4">Download the CGRA-Flow demo video</a>.
+</video>
+<p align="center"><em>CGRA-Flow End-to-End Demo (AI Multi-CGRA Design → Mapping → RTL Verification → OpenROAD Layout): <a href="https://cgra-flow.vercel.app/" target="_blank" rel="noopener noreferrer">Try CGRA-Flow Online →</a></em></p>
+
+<details>
+<summary><em>Earlier Demo: Neura-Flow Demo (2026-03)</em></summary>
+<br>
+
 [![Neura-Flow demo 20260307](https://github.com/user-attachments/assets/bb8ae79b-ecf5-4b13-ade3-935b39a449c5)](https://cgra-flow.vercel.app/)
-<p align="center"><em>Interactive Web Demo: <a href="https://cgra-flow.vercel.app/" target="_blank" rel="noopener noreferrer">Try CGRA-Flow Online →</a></em></p>
+</details>
 
 
 Selected Publications
