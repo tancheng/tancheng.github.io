@@ -24,13 +24,6 @@ I am dedicated to democratizing domain-specific reconfigurable dataflow accelera
 </video>
 <p align="center"><em>CGRA-Flow End-to-End Demo (AI Multi-CGRA Design → Mapping → RTL Verification → OpenROAD Layout): <a href="https://cgra-flow.vercel.app/" target="_blank" rel="noopener noreferrer">Try CGRA-Flow Online →</a></em></p>
 
-<details>
-<summary><em>Earlier Demo: Neura-Flow Demo (2026-03)</em></summary>
-<br>
-
-[![Neura-Flow demo 20260307](https://github.com/user-attachments/assets/bb8ae79b-ecf5-4b13-ade3-935b39a449c5)](https://cgra-flow.vercel.app/)
-</details>
-
 
 Selected Publications
 ------
