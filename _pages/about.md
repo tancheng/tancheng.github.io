@@ -22,7 +22,7 @@ I am dedicated to democratizing domain-specific reconfigurable dataflow accelera
   <source src="/assets/videos/cgra_flow_demo_2026.mp4" type="video/mp4">
   Your browser does not support HTML5 video. <a href="/assets/videos/cgra_flow_demo_2026.mp4">Download the CGRA-Flow demo video</a>.
 </video>
-<p align="center"><em>CGRA-Flow End-to-End Demo (AI Multi-CGRA Design → Mapping → RTL Verification → OpenROAD Layout): <a href="https://cgra-flow.vercel.app/" target="_blank" rel="noopener noreferrer">Try CGRA-Flow Online →</a></em></p>
+<p align="center"><em>CGRA-Flow End-to-End Demo (AI Multi-CGRA Design → Mapping → Zeonica Simulation → RTL Verification → OpenROAD Layout): <a href="https://cgra-flow.vercel.app/" target="_blank" rel="noopener noreferrer">Try CGRA-Flow Online →</a></em></p>
 
 
 Selected Publications
