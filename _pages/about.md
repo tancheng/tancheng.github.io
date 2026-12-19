@@ -83,6 +83,7 @@ Talks
 ------
 
 - Neura: A Unified Framework for Hierarchical and Adaptive CGRAs, ASPLOS'26.
+- Hardware/Software Co-Design for Efficient Acceleration on CGRAs, William & Mary'26.
 - [Hardware/Software Co-Design for Efficient Acceleration on CGRAs](https://youtu.be/0cVDH28pHxA), Rutgers REFAI Seminar'25.
 - ICED: An Integrated CGRA Framework Enabling DVFS-Aware Acceleration, MICRO'24.
 - VecPAC: A Vectorizable and Precision-Aware CGRA, ICCAD'23.
